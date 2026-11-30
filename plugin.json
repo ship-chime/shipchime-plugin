@@ -56,9 +56,9 @@
             },
             {
               "description": "Edit a draft and send it for review",
-              "prompt": "Shorten the notes of the release waiting for review and send it back for review.",
+              "prompt": "Shorten the notes of the Web App 1.8.0 draft and send it for review.",
               "tools_triggered": "list_releases, get_release, update_release, submit_for_review",
-              "expected_behavior": "The edited release, submitted for review, with a note that a person must approve it."
+              "expected_behavior": "The 1.8.0 draft with shorter notes, submitted for review, with a note that a person must approve it before it's public."
             },
             {
               "description": "Publish a draft when allowed",
