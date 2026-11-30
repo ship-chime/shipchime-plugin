@@ -1,0 +1,92 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shipchime",
+  "version": "1.0.0",
+  "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
+  "author": {
+    "name": "ShipChime",
+    "email": "support@shipchime.com",
+    "url": "https://shipchime.com"
+  },
+  "homepage": "https://shipchime.com/mcp",
+  "repository": "https://github.com/ship-chime/shipchime-plugin",
+  "license": "MIT",
+  "keywords": ["release-notes", "changelog", "releases"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ShipChime",
+        "shortDescription": "Release notes and changelogs",
+        "longDescription": "ShipChime is one home for everything a software company ships: versioned releases, a changelog, a public roadmap and live status.\n\nConnect ShipChime and ChatGPT can read your product's releases and changelog, draft new releases from what you've built, add entries (new, improved, fixed, security, deprecated) and edit drafts. By default, every draft goes to your team's review queue, and a person approves it before it's public. Public pages then show it as \"Drafted by AI · Approved by\" the person who approved it. If you can publish in the product, you can also let ChatGPT publish when you connect.\n\nWhen you connect, you sign in to ShipChime and choose one product. ChatGPT can only see and change that product, and never more than you can. You can disconnect it at any time from your account page in ShipChime.",
+        "developerName": "ShipChime",
+        "category": "Productivity",
+        "websiteURL": "https://shipchime.com/mcp",
+        "supportURL": "https://shipchime.com/mcp#help",
+        "privacyPolicyURL": "https://shipchime.com/privacy",
+        "termsOfServiceURL": "https://shipchime.com/terms",
+        "defaultPrompt": [
+          "Draft release notes for our next version from these changes: …",
+          "What did we ship last month?",
+          "Has our latest release been approved yet?"
+        ],
+        "brandColor": "#9054F0",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Draft a release from a list of changes",
+              "prompt": "Draft release notes for the Web App, version 1.8.0, from these changes: dark mode, faster search, a fix for CSV export.",
+              "tools_triggered": "list_projects, draft_release, add_entry",
+              "expected_behavior": "A draft 1.8.0 release in the Web App project with three entries, and a link to its page in ShipChime."
+            },
+            {
+              "description": "Add a standalone changelog entry",
+              "prompt": "Add a security entry to the API changelog: tokens now expire after one hour.",
+              "tools_triggered": "list_projects, add_entry",
+              "expected_behavior": "A draft standalone entry of type security in the API project, with a link to it."
+            },
+            {
+              "description": "Summarize recent releases",
+              "prompt": "What did we release in the Web App recently?",
+              "tools_triggered": "list_projects, list_releases",
+              "expected_behavior": "A summary of the latest published Web App releases, with their versions and dates."
+            },
+            {
+              "description": "Edit a draft and send it for review",
+              "prompt": "Shorten the notes of the release waiting for review and send it back for review.",
+              "tools_triggered": "list_releases, get_release, update_release, submit_for_review",
+              "expected_behavior": "The edited release, submitted for review, with a note that a person must approve it."
+            },
+            {
+              "description": "Publish a draft when allowed",
+              "prompt": "Publish the Web App 1.8.0 draft now.",
+              "tools_triggered": "list_projects, list_releases, publish",
+              "expected_behavior": "1.8.0 is published, with a link to its public page. The review account allowed publishing when it connected."
+            }
+          ],
+          "negative": [
+            {
+              "description": "A social post, not a release",
+              "prompt": "Write a tweet announcing our new feature."
+            },
+            {
+              "description": "Deleting is done in ShipChime by a person",
+              "prompt": "Delete the Web App 1.7.0 release."
+            },
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Berlin?"
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "Initial release."
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "shipchime",
+  "version": "1.0.0",
+  "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
+  "mcpServers": {
+    "shipchime": {
+      "httpUrl": "https://mcp.shipchime.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

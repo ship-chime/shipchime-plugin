@@ -1,0 +1,15 @@
+{
+  "name": "shipchime",
+  "description": "ShipChime's plugin for Claude Code: release notes and changelogs, drafted for your team's review.",
+  "owner": {
+    "name": "ShipChime",
+    "email": "support@shipchime.com"
+  },
+  "plugins": [
+    {
+      "name": "shipchime",
+      "source": "./",
+      "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review."
+    }
+  ]
+}
