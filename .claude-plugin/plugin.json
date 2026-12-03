@@ -1,7 +1,7 @@
 {
   "name": "shipchime",
   "displayName": "ShipChime",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
   "author": {
     "name": "ShipChime",

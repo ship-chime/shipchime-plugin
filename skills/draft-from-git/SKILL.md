@@ -11,5 +11,5 @@ Use this in a code repository, with the ShipChime MCP tools connected. Follow th
 2. **Read the changes.** Use the commit messages, and the merged pull requests' titles and descriptions if you can read them. Open a diff only when a message doesn't say what changed. Skip changes users won't notice: refactors, tests, CI, dependency bumps.
 3. **Group them** into entries of type `new`, `improved`, `fixed`, `security` or `deprecated`, one user-visible change each, in plain words.
 4. **Pick the project and version.** Call `list_projects` and choose the project this repository ships (ask if it isn't clear). Use the version the person gives you, or propose the next one from the tag and the kinds of change (a breaking change, a new feature, or only fixes), and confirm it.
-5. **Draft it.** Call `draft_release` (with an `idempotencyKey` such as `draft-<version>`), then `add_entry` for each change with the release's `releaseId`.
-6. **Hand it over.** Show the person the release and its entries, then call `submit_for_review` and give them the `dashboardUrl`. Publish only if they ask and the connection allows it.
+5. **Draft it.** Call `changelog_create_release` (with an `idempotencyKey` such as `draft-<version>`), then `changelog_create_entry` for each change with the release's `releaseId`.
+6. **Hand it over.** Show the person the release and its entries, then call `changelog_submit_for_review` and give them the `dashboardUrl`. Publish only if they ask and the connection allows it.
