@@ -10,12 +10,12 @@ ShipChime holds a product's releases and changelog. A product has projects (such
 ## Find where it goes
 
 1. Call `list_projects` to find the project and its id. If the person names a project ("the API"), pick it by name; if it's unclear which, ask.
-2. Check the project's versioning before you pick a version: semver (`2.4.0`) or a date (`2026-11-08`). Use the version the person gives you. Never invent one: if there's none, ask, or look at the latest release with `list_releases` and propose the next.
+2. Check the project's versioning before you pick a version: semver (`2.4.0`) or a date (`2026-11-08`). Use the version the person gives you. Never invent one: if there's none, ask, or look at the latest release with `changelog_list_releases` and propose the next.
 
 ## A release, or a standalone entry
 
-- **A release** groups the changes that shipped together under a version. Call `draft_release` with the project, `version`, a short `title` and `notes` in Markdown. Then add each change with `add_entry`, passing the release's id as `releaseId`.
-- **A standalone entry** is one change shipped on its own, such as a fix between releases. Call `add_entry` without `releaseId`.
+- **A release** groups the changes that shipped together under a version. Call `changelog_create_release` with the project, `version`, a short `title` and `notes` in Markdown. Then add each change with `changelog_create_entry`, passing the release's id as `releaseId`.
+- **A standalone entry** is one change shipped on its own, such as a fix between releases. Call `changelog_create_entry` without `releaseId`.
 
 Each entry has a `type`: `new`, `improved`, `fixed`, `security` or `deprecated`, a short `title` and an optional `body` in Markdown.
 
@@ -27,13 +27,13 @@ Pass an `idempotencyKey` (any unique string, such as `draft-2.4.0`) when you cre
 - One change per entry. Start each title with what the user can now do, or what's fixed ("Export boards to CSV", "Search no longer drops accents").
 - Keep the release `notes` to a short paragraph that sums up the release; the entries carry the detail.
 - Only describe changes you were given or can see in the source (commits, pull requests, a diff). Never invent a change, a number or a date.
-- Match the tone of the product's earlier releases (`list_releases` shows them).
+- Match the tone of the product's earlier releases (`changelog_list_releases` shows them).
 
 ## Review and publishing
 
-- Drafts wait in the product's review queue. When the draft is ready, call `submit_for_review`, and give the person the `dashboardUrl` from the answer, so they can review it.
-- If the person who connected you allowed publishing, `publish` and `change_publish_date` work too. Publish only when the person asks you to, and give them the `publicUrl` from the answer. Without that permission, these tools are refused: submit for review instead.
-- To change a draft, read it first (`get_release`, `get_entry`), then edit with `update_release` or `update_entry`, passing the `revision` you read. A `revision_mismatch` error means someone else changed it: read it again and redo your edit.
+- Drafts wait in the product's review queue. When the draft is ready, call `changelog_submit_for_review`, and give the person the `dashboardUrl` from the answer, so they can review it.
+- If the person who connected you allowed publishing, `changelog_publish` and `changelog_change_publish_date` work too. Publish only when the person asks you to, and give them the `publicUrl` from the answer. Without that permission, these tools are refused: submit for review instead.
+- To change a draft, read it first (`changelog_get_release`, `changelog_get_entry`), then edit with `changelog_update_release` or `changelog_update_entry`, passing the `revision` you read. A `revision_mismatch` error means someone else changed it: read it again and redo your edit.
 
 ## Errors
 

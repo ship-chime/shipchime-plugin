@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "shipchime",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
   "author": {
     "name": "ShipChime",
@@ -39,31 +39,31 @@
             {
               "description": "Draft a release from a list of changes",
               "prompt": "Draft release notes for the Web App, version 1.8.0, from these changes: dark mode, faster search, a fix for CSV export.",
-              "tools_triggered": "list_projects, draft_release, add_entry",
+              "tools_triggered": "list_projects, changelog_create_release, changelog_create_entry",
               "expected_behavior": "A draft 1.8.0 release in the Web App project with three entries, and a link to its page in ShipChime."
             },
             {
               "description": "Add a standalone changelog entry",
               "prompt": "Add a security entry to the API changelog: tokens now expire after one hour.",
-              "tools_triggered": "list_projects, add_entry",
+              "tools_triggered": "list_projects, changelog_create_entry",
               "expected_behavior": "A draft standalone entry of type security in the API project, with a link to it."
             },
             {
               "description": "Summarize recent releases",
               "prompt": "What did we release in the Web App recently?",
-              "tools_triggered": "list_projects, list_releases",
+              "tools_triggered": "list_projects, changelog_list_releases",
               "expected_behavior": "A summary of the latest published Web App releases, with their versions and dates."
             },
             {
               "description": "Edit a draft and send it for review",
               "prompt": "Shorten the notes of the Web App 1.8.0 draft and send it for review.",
-              "tools_triggered": "list_releases, get_release, update_release, submit_for_review",
+              "tools_triggered": "changelog_list_releases, changelog_get_release, changelog_update_release, changelog_submit_for_review",
               "expected_behavior": "The 1.8.0 draft with shorter notes, submitted for review, with a note that a person must approve it before it's public."
             },
             {
               "description": "Publish a draft when allowed",
               "prompt": "Publish the Web App 1.8.0 draft now.",
-              "tools_triggered": "list_projects, list_releases, publish",
+              "tools_triggered": "list_projects, changelog_list_releases, changelog_publish",
               "expected_behavior": "1.8.0 is published, with a link to its public page. The review account allowed publishing when it connected."
             }
           ],
