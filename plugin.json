@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "shipchime",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
   "author": {
     "name": "ShipChime",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "ShipChime",
         "shortDescription": "Release notes and changelogs",
-        "longDescription": "ShipChime is one home for everything a software company ships: versioned releases, a changelog, a public roadmap and live status.\n\nConnect ShipChime and ChatGPT can read your product's releases and changelog, draft new releases from what you've built, add entries (new, improved, fixed, security, deprecated) and edit drafts. By default, every draft goes to your team's review queue, and a person approves it before it's public. Public pages then show it as \"Drafted by AI · Approved by\" the person who approved it. If you can publish in the product, you can also let ChatGPT publish when you connect.\n\nWhen you connect, you sign in to ShipChime and choose one product. ChatGPT can only see and change that product, and never more than you can. You can disconnect it at any time from your account page in ShipChime.",
+        "longDescription": "ShipChime is one home for everything a software company ships: versioned releases, a changelog, ideas, a public roadmap and live status.\n\nConnect ShipChime and ChatGPT can read your product's releases and changelog, draft new releases from what you've built, add entries (new, improved, fixed, security, deprecated) and edit drafts. It can also search the ideas your readers and team suggest, add new ones, merge duplicates and link ideas to the release that ships them. By default, every draft goes to your team's review queue, and a person approves it before it's public. Public pages then show it as \"Drafted by AI · Approved by\" the person who approved it. If you can publish in the product, you can also let ChatGPT publish when you connect, and if you can change its ideas, let it move them on your roadmap.\n\nWhen you connect, you sign in to ShipChime and choose one product. ChatGPT can only see and change that product, and never more than you can. You can disconnect it at any time from your account page in ShipChime.",
         "developerName": "ShipChime",
         "category": "Productivity",
         "websiteURL": "https://shipchime.com/mcp",
@@ -43,10 +43,10 @@
               "expected_behavior": "A draft 1.8.0 release in the Web App project with three entries, and a link to its page in ShipChime."
             },
             {
-              "description": "Add a standalone changelog entry",
-              "prompt": "Add a security entry to the API changelog: tokens now expire after one hour.",
-              "tools_triggered": "list_projects, changelog_create_entry",
-              "expected_behavior": "A draft standalone entry of type security in the API project, with a link to it."
+              "description": "Merge two ideas that ask for the same thing",
+              "prompt": "Two Web App ideas ask for PDF export. Merge the newer one into the older one.",
+              "tools_triggered": "ideas_search, ideas_merge",
+              "expected_behavior": "\"Download boards as PDF files\" (#2) is merged into \"Export a board as PDF\" (#1), with a note that a person can undo the merge in ShipChime."
             },
             {
               "description": "Summarize recent releases",
