@@ -1,8 +1,8 @@
 # ShipChime for AI agents
 
-[ShipChime](https://shipchime.com) is one home for everything a software company ships: versioned releases, a changelog, a public roadmap and live status. This repository connects AI agents to it. Claude, ChatGPT, Gemini CLI and other agents can read your product's releases and changelog, draft new releases and changelog entries from your work, and send them to your team's review queue.
+[ShipChime](https://shipchime.com) is one home for everything a software company ships: versioned releases, a changelog, ideas, a public roadmap and live status. This repository connects AI agents to it. Claude, ChatGPT, Gemini CLI and other agents can read your product's releases and changelog, draft new releases and changelog entries from your work, and send them to your team's review queue. They can also search the ideas your readers and team suggest, add new ones, merge duplicates and link ideas to the release that ships them.
 
-The agent signs in as you, works in the one product you choose, and never does more than you can. By default, a person approves every draft before it's public; if you publish in that product yourself, you can also let the agent publish when you connect. Everything it writes is marked "Drafted by AI".
+The agent signs in as you, works in the one product you choose, and never does more than you can. By default, a person approves every draft before it's public. If you publish in that product yourself, you can also let the agent publish when you connect, and if you can change its ideas, let it move them on your roadmap. Everything it writes is marked "Drafted by AI".
 
 The MCP server's address is `https://mcp.shipchime.com/mcp`. Read [Connect your AI agent to ShipChime](https://shipchime.com/mcp) for every way to connect.
 
@@ -13,8 +13,12 @@ The MCP server's address is `https://mcp.shipchime.com/mcp`. Read [Connect your 
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code, and Claude's plugin directory |
 | `plugin.json`, `mcp.json`, `assets/` | ChatGPT (an agent plugin) |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI |
-| `skills/release-notes` | How to write release notes and changelog entries with ShipChime's tools |
+| `skills/release-notes` | How to write release notes and changelog entries with ShipChime's tools, and link the ideas a release ships |
 | `skills/draft-from-git` | Draft a release from a repository's git history since the last tag |
+| `skills/announce-release` | Write an announcement, email, post or summary of what shipped, from published releases |
+| `skills/capture-feedback` | Turn customer feedback into ideas, without duplicates or customers' personal details |
+| `skills/tidy-ideas` | Find duplicate ideas and merge them, with the person's yes for each |
+| `skills/update-roadmap` | Move ideas between the roadmap's columns, confirming each move |
 
 ## Install
 
@@ -25,7 +29,7 @@ claude plugin marketplace add ship-chime/shipchime-plugin
 claude plugin install shipchime@shipchime
 ```
 
-Then run `/mcp` to sign in to ShipChime. Ask "Draft release notes for 2.4.0 from the commits since the last tag", or run `/shipchime:draft-from-git`.
+Then run `/mcp` to sign in to ShipChime. Ask "Draft release notes for 2.4.0 from the commits since the last tag", "Log this customer's request as an idea", "We've started dark mode: update the roadmap" or "Write a post about our latest release", or run a skill such as `/shipchime:draft-from-git`.
 
 **Claude on the web, desktop and mobile:** add a custom connector with the address above.
 
