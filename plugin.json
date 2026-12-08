@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "shipchime",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
   "author": {
     "name": "ShipChime",
     "email": "support@shipchime.com",
     "url": "https://shipchime.com"
   },
-  "homepage": "https://shipchime.com/mcp",
+  "homepage": "https://shipchime.com",
   "repository": "https://github.com/ship-chime/shipchime-plugin",
   "license": "MIT",
   "keywords": ["release-notes", "changelog", "releases", "ideas", "roadmap"],
@@ -30,7 +30,7 @@
           "Link ideas to the release that ships them",
           "Move ideas on the roadmap, when you allow it"
         ],
-        "websiteURL": "https://shipchime.com/mcp",
+        "websiteURL": "https://shipchime.com",
         "supportURL": "https://shipchime.com/mcp#help",
         "privacyPolicyURL": "https://shipchime.com/privacy",
         "termsOfServiceURL": "https://shipchime.com/terms",
