@@ -13,7 +13,7 @@ The MCP server's address is `https://mcp.shipchime.com/mcp`. Read [Connect your 
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` | Claude Code, and Claude's plugin directory |
 | `plugin.json`, `mcp.json`, `assets/` | ChatGPT (an agent plugin) |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI |
-| `openclaw.plugin.json`, `package.json` | OpenClaw, and ClawHub's plugin registry |
+| `openclaw.plugin.json`, `package.json`, `index.js` | OpenClaw, and ClawHub's plugin registry |
 | `skills/release-notes` | How to write release notes and changelog entries with ShipChime's tools, and link the ideas a release ships |
 | `skills/draft-from-git` | Draft a release from a repository's git history since the last tag |
 | `skills/announce-release` | Write an announcement, email, post or summary of what shipped, from published releases |
