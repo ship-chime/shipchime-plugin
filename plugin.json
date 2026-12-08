@@ -11,7 +11,7 @@
   "homepage": "https://shipchime.com/mcp",
   "repository": "https://github.com/ship-chime/shipchime-plugin",
   "license": "MIT",
-  "keywords": ["release-notes", "changelog", "releases"],
+  "keywords": ["release-notes", "changelog", "releases", "ideas", "roadmap"],
   "extensions": {
     "com.openai": {
       "interface": {
@@ -85,7 +85,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Initial release."
+        "release_notes": "Ideas and the roadmap: search, add and merge a product's ideas, link them to the release that ships them, and move them on the roadmap when the connection allows it."
       }
     }
   }
