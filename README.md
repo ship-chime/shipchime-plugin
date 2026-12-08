@@ -15,6 +15,10 @@ The MCP server's address is `https://mcp.shipchime.com/mcp`. Read [Connect your 
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI |
 | `skills/release-notes` | How to write release notes and changelog entries with ShipChime's tools, and link the ideas a release ships |
 | `skills/draft-from-git` | Draft a release from a repository's git history since the last tag |
+| `skills/announce-release` | Write an announcement, email, post or summary of what shipped, from published releases |
+| `skills/capture-feedback` | Turn customer feedback into ideas, without duplicates or customers' personal details |
+| `skills/tidy-ideas` | Find duplicate ideas and merge them, with the person's yes for each |
+| `skills/update-roadmap` | Move ideas between the roadmap's columns, confirming each move |
 
 ## Install
 
@@ -25,7 +29,7 @@ claude plugin marketplace add ship-chime/shipchime-plugin
 claude plugin install shipchime@shipchime
 ```
 
-Then run `/mcp` to sign in to ShipChime. Ask "Draft release notes for 2.4.0 from the commits since the last tag", or run `/shipchime:draft-from-git`.
+Then run `/mcp` to sign in to ShipChime. Ask "Draft release notes for 2.4.0 from the commits since the last tag", "Log this customer's request as an idea", "We've started dark mode: update the roadmap" or "Write a post about our latest release", or run a skill such as `/shipchime:draft-from-git`.
 
 **Claude on the web, desktop and mobile:** add a custom connector with the address above.
 
