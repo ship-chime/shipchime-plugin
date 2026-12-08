@@ -1,0 +1,23 @@
+{
+  "name": "shipchime",
+  "version": "1.2.0",
+  "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ShipChime <support@shipchime.com> (https://shipchime.com)",
+  "homepage": "https://shipchime.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ship-chime/shipchime-plugin.git"
+  },
+  "keywords": ["release-notes", "changelog", "releases", "ideas", "roadmap", "mcp", "openclaw"],
+  "files": ["openclaw.plugin.json", "skills/", "assets/icon.png", "README.md", "LICENSE"],
+  "openclaw": {
+    "compat": {
+      "pluginApi": ">=2026.12.5"
+    },
+    "build": {
+      "openclawVersion": "2026.12.5"
+    }
+  }
+}

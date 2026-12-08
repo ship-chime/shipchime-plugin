@@ -1,0 +1,23 @@
+{
+  "id": "shipchime",
+  "name": "ShipChime",
+  "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
+  "categories": ["productivity"],
+  "skills": ["./skills"],
+  "mcpServers": {
+    "shipchime": {
+      "url": "https://mcp.shipchime.com/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth"
+    }
+  },
+  "recommendedPrompts": [
+    "Draft release notes for 2.4.0 from the commits since the last tag",
+    "Log this customer's request as an idea",
+    "Write a post about our latest release"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}
