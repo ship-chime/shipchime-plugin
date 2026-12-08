@@ -42,6 +42,15 @@ Then run `/mcp` to sign in to ShipChime. Ask "Draft release notes for 2.4.0 from
 gemini extensions install https://github.com/ship-chime/shipchime-plugin
 ```
 
+**OpenClaw:** install the plugin from [ClawHub](https://clawhub.ai/iammuneeb/plugins/shipchime) (OpenClaw 2026.12.5 or later).
+
+```bash
+openclaw plugins install @iammuneeb/shipchime
+openclaw mcp login shipchime
+```
+
+With the Gateway running, the second command prints a link to sign in to ShipChime. Then ask your agent to draft release notes, log feedback as ideas or update the roadmap, as with Claude Code above.
+
 **Anything else** that takes remote MCP servers with OAuth:
 
 ```json
