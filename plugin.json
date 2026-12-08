@@ -20,6 +20,15 @@
         "longDescription": "ShipChime is one home for everything a software company ships: versioned releases, a changelog, ideas, a public roadmap and live status.\n\nConnect ShipChime and ChatGPT can read your product's releases and changelog, draft new releases from what you've built, add entries (new, improved, fixed, security, deprecated) and edit drafts. It can also search the ideas your readers and team suggest, add new ones, merge duplicates and link ideas to the release that ships them. By default, every draft goes to your team's review queue, and a person approves it before it's public. Public pages then show it as \"Drafted by AI · Approved by\" the person who approved it. If you can publish in the product, you can also let ChatGPT publish when you connect, and if you can change its ideas, let it move them on your roadmap.\n\nWhen you connect, you sign in to ShipChime and choose one product. ChatGPT can only see and change that product, and never more than you can. You can disconnect it at any time from your account page in ShipChime.",
         "developerName": "ShipChime",
         "category": "Productivity",
+        "capabilities": [
+          "Read releases and the changelog",
+          "Draft releases and changelog entries",
+          "Edit drafts and send them for review",
+          "Publish, when you allow it",
+          "Search, add and merge ideas",
+          "Link ideas to the release that ships them",
+          "Move ideas on the roadmap, when you allow it"
+        ],
         "websiteURL": "https://shipchime.com/mcp",
         "supportURL": "https://shipchime.com/mcp#help",
         "privacyPolicyURL": "https://shipchime.com/privacy",
@@ -85,7 +94,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Ideas and the roadmap: search, add and merge a product's ideas, link them to the release that ships them, and move them on the roadmap when the connection allows it."
+        "release_notes": "First release in the plugin directory. Read a product's releases and changelog, draft releases and entries for the team's review, and publish when the person allows it. Search, add and merge ideas, link them to the release that ships them, and move them on the roadmap when allowed."
       }
     }
   }
