@@ -12,8 +12,9 @@
             "tokenUrl": "https://shipchime.com/app/api/auth/oauth2/token",
             "authorizationServerBase": "https://shipchime.com",
             "resource": "https://mcp.shipchime.com/mcp",
+            "registrationUrl": "https://shipchime.com/app/api/auth/oauth2/register",
             "client": {
-              "mode": "cimd"
+              "mode": "dcr"
             }
           }
         }
