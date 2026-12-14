@@ -1,7 +1,7 @@
 {
   "id": "shipchime",
   "name": "ShipChime",
-  "description": "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
+  "description": "Draft release notes, changelog entries and docs pages in ShipChime from your work, and send them to your team for review.",
   "categories": ["productivity"],
   "skills": ["./skills"],
   "mcpServers": {
@@ -14,7 +14,8 @@
   "recommendedPrompts": [
     "Draft release notes for 2.4.0 from the commits since the last tag",
     "Log this customer's request as an idea",
-    "Write a post about our latest release"
+    "Write a post about our latest release",
+    "Update the docs for this change"
   ],
   "configSchema": {
     "type": "object",
