@@ -5,6 +5,6 @@ export default {
   id: "shipchime",
   name: "ShipChime",
   description:
-    "Draft release notes and changelog entries in ShipChime from your work, and send them to your team for review.",
+    "Draft release notes, changelog entries and docs pages in ShipChime from your work, and send them to your team for review.",
   register() {},
 };
