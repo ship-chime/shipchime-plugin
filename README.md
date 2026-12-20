@@ -21,6 +21,7 @@ The MCP server's address is `https://mcp.shipchime.com/mcp`. Read [Connect your 
 | `skills/capture-feedback` | Turn customer feedback into ideas, without duplicates or customers' personal details |
 | `skills/tidy-ideas` | Find duplicate ideas and merge them, with the person's yes for each |
 | `skills/update-roadmap` | Move ideas between the roadmap's columns, confirming each move |
+| `skills/report-analytics` | Say how a product's pages were read, by people and AI agents, from its analytics |
 
 ## Install
 
