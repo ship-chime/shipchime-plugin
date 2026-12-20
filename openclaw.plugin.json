@@ -15,7 +15,8 @@
     "Draft release notes for 2.4.0 from the commits since the last tag",
     "Log this customer's request as an idea",
     "Write a post about our latest release",
-    "Update the docs for this change"
+    "Update the docs for this change",
+    "How many people read our latest release?"
   ],
   "configSchema": {
     "type": "object",

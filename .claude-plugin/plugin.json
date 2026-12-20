@@ -1,7 +1,7 @@
 {
   "name": "shipchime",
   "displayName": "ShipChime",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Draft release notes, changelog entries and docs pages in ShipChime from your work, and send them to your team for review.",
   "author": {
     "name": "ShipChime",
@@ -11,7 +11,7 @@
   "homepage": "https://shipchime.com",
   "repository": "https://github.com/ship-chime/shipchime-plugin",
   "license": "MIT",
-  "keywords": ["release-notes", "changelog", "releases", "ideas", "roadmap", "docs", "mcp"],
+  "keywords": ["release-notes", "changelog", "releases", "ideas", "roadmap", "docs", "analytics", "mcp"],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://shipchime.com/mcp",
   "supportUrl": "https://shipchime.com/mcp#help",
